@@ -1,6 +1,5 @@
 # My-planner
-
-\- A personal daily and weekly planner
+- A personal daily and weekly planner
 
 
 
