@@ -1,0 +1,1 @@
+print("9:00-9:30 Study Python\n9:30-10:00 GO for a Walk")
