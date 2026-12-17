@@ -6,7 +6,17 @@ def format_activity(start_time, title):
     end_hour, end_minute = divmod(end_minutes, 60)
     return f"{start_time}-{end_hour:02d}:{end_minute:02d} {title}"
 
+activities= []
 
-start_time = input("Enter the start time (HH:MM): ")
-title = input("Enter your activity: ")
-print(format_activity(start_time, title))
+while True:
+    start_time = input("Enter the start time (HH:MM), or press Enter to finish: ")
+    if start_time == "":
+        break
+    else:
+        title = input("Enter activity name: ")
+        activity = format_activity(start_time, title)
+        activities.append(activity)
+
+print("Today's plan")
+for activity in activities:
+    print(activity)
