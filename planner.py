@@ -18,5 +18,7 @@ while True:
         activities.append(activity)
 
 print("Today's plan")
-for activity in activities:
-    print(activity)
+with open("daily_plan.txt", "w", encoding="utf-8") as file:
+    for activity in activities:
+        print(activity)
+        file.write(activity + "\n")
